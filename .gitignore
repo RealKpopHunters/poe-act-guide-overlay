@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+env/
+venv/
+
+# Distribution / Build
+dist/
+build/
+*.spec
+
+# Log files
+*.log
+error_log.txt
+
+# User progress
+progress.json
